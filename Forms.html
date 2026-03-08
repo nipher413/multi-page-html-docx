@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Docs | Forms</title>
+  </head>
+  <body>
+
+    <header>
+      <h1>📚 HTML Documentation System</h1>
+      <p>A professional multi-page website built with pure HTML.</p>
+    </header>
+
+    <nav>
+      <strong>Navigate:</strong>
+      <a href="index.html">🏠 Home</a> |
+      <a href="tables.html">📊 Tables</a> |
+      <a href="forms.html">📝 Forms</a> |
+      <a href="media.html">🎬 Media</a> |
+      <a href="extras.html">⭐ Extras</a>
+    </nav>
+
+    <hr />
+
+    <main>
+      <h2>📝 Forms Page</h2>
+
+      <!-- FORM 1: Contact Form -->
+      <h3>Form 1 — Contact Form</h3>
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Personal Details</legend>
+
+          <label for="full-name">Full Name:</label><br />
+          <input type="text" id="full-name" name="full_name"
+                 required minlength="2"
+                 placeholder="e.g. Jane Doe" /><br /><br />
+
+          <label for="email">Email Address:</label><br />
+          <input type="email" id="email" name="email"
+                 required
+                 placeholder="e.g. jane@example.com" /><br /><br />
+
+          <label for="phone">Phone Number:</label><br />
+          <input type="tel" id="phone" name="phone"
+                 placeholder="e.g. +27 71 000 0000" /><br /><br />
+
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+          <legend>Your Message</legend>
+
+          <label for="subject">Subject:</label><br />
+          <input type="text" id="subject" name="subject"
+                 required placeholder="What is this about?" /><br /><br />
+
+          <label for="message">Message:</label><br />
+          <textarea id="message" name="message"
+                    rows="6" cols="50" required
+                    placeholder="Write your message here..."></textarea><br /><br />
+
+        </fieldset>
+
+        <br />
+        <button type="submit">Send Message</button>
+        <button type="reset">Clear Form</button>
+
+      </form>
+
+      <hr />
+
+      <!-- FORM 2: Survey Form -->
+      <h3>Form 2 — Student Survey</h3>
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Course Feedback</legend>
+
+          <label for="course">Course Name:</label><br />
+          <select id="course" name="course">
+            <option value="">-- Select a course --</option>
+            <option value="html">HTML Foundations</option>
+            <option value="css">CSS Styling</option>
+            <option value="js">JavaScript Basics</option>
+            <option value="git">Git &amp; GitHub</option>
+          </select><br /><br />
+
+          <p>How would you rate this course?</p>
+          <label><input type="radio" name="rating" value="5" /> ⭐⭐⭐⭐⭐ Excellent</label><br />
+          <label><input type="radio" name="rating" value="4" /> ⭐⭐⭐⭐ Good</label><br />
+          <label><input type="radio" name="rating" value="3" /> ⭐⭐⭐ Average</label><br /><br />
+
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+          <legend>Topics Covered</legend>
+
+          <label><input type="checkbox" name="topic" value="structure" /> HTML Structure</label><br />
+          <label><input type="checkbox" name="topic" value="forms" /> Forms &amp; Inputs</label><br />
+          <label><input type="checkbox" name="topic" value="tables" /> Tables</label><br />
+          <label><input type="checkbox" name="topic" value="media" /> Media</label><br /><br />
+
+        </fieldset>
+
+        <br />
+
+        <fieldset>
+          <legend>Extra Info</legend>
+
+          <label for="suggestions">Suggestions:</label><br />
+          <textarea id="suggestions" name="suggestions"
+                    rows="4" cols="50"
+                    placeholder="Share your thoughts..."></textarea><br /><br />
+
+        </fieldset>
+
+        <br />
+        <button type="submit">Submit Survey</button>
+        <button type="reset">Reset</button>
+
+      </form>
+
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>&copy; 2025 HTML Documentation System</p>
+    </footer>
+
+  </body>
+</html>

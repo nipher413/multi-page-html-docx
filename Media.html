@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Docs | Media</title>
+  </head>
+  <body>
+
+    <header>
+      <h1>📚 HTML Documentation System</h1>
+      <p>A professional multi-page website built with pure HTML.</p>
+    </header>
+
+    <nav>
+      <strong>Navigate:</strong>
+      <a href="index.html">🏠 Home</a> |
+      <a href="tables.html">📊 Tables</a> |
+      <a href="forms.html">📝 Forms</a> |
+      <a href="media.html">🎬 Media</a> |
+      <a href="extras.html">⭐ Extras</a>
+    </nav>
+
+    <hr />
+
+    <main>
+      <h2>🎬 Media Page</h2>
+
+      <!-- SECTION 1: Image -->
+      <h3>1. Clickable Image</h3>
+      <p>Click the image to open a Git tutorial on YouTube.</p>
+
+      <a href="https://www.youtube.com/watch?v=RGOj5yH7evk"
+         target="_blank" rel="noopener noreferrer">
+        <img
+          src="https://img.youtube.com/vi/RGOj5yH7evk/maxresdefault.jpg"
+          alt="Click to watch Git Tutorial on YouTube"
+          width="600"
+        />
+      </a>
+
+      <hr />
+
+      <!-- SECTION 2: Embedded Video -->
+      <h3>2. Embedded YouTube Video</h3>
+      <p>This video plays directly on the page using an iframe.</p>
+
+      <iframe
+        width="600"
+        height="340"
+        src="https://www.youtube.com/embed/RGOj5yH7evk"
+        title="Git and GitHub Tutorial for Beginners"
+        allowfullscreen>
+      </iframe>
+
+      <hr />
+
+      <!-- SECTION 3: Audio -->
+      <h3>3. Audio Element</h3>
+      <p>The audio tag lets you embed sound with playback controls.</p>
+
+      <audio controls>
+        <source src="audio-sample.mp3" type="audio/mpeg" />
+        Your browser does not support the audio element.
+      </audio>
+
+      <hr />
+
+      <!-- SECTION 4: SVG -->
+      <h3>4. SVG Graphics</h3>
+
+      <h4>Circle</h4>
+      <svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="80"
+                fill="#4A90D9" stroke="#1a5fa8" stroke-width="4" />
+        <text x="100" y="107" text-anchor="middle"
+              fill="white" font-size="16">Circle</text>
+      </svg>
+
+      <h4>Rectangle</h4>
+      <svg width="300" height="120" xmlns="http://www.w3.org/2000/svg">
+        <rect x="10" y="10" width="280" height="100"
+              rx="10" ry="10"
+              fill="#F5A623" stroke="#c47d0e" stroke-width="3" />
+        <text x="150" y="65" text-anchor="middle"
+              fill="white" font-size="16">Rectangle</text>
+      </svg>
+
+      <h4>Simple House</h4>
+      <svg width="200" height="200" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="100,10 190,90 10,90" fill="#E74C3C" />
+        <rect x="30" y="90" width="140" height="90"
+              fill="#ECF0F1" stroke="#BDC3C7" stroke-width="2" />
+        <rect x="75" y="130" width="50" height="50" fill="#8B4513" />
+        <rect x="40" y="105" width="30" height="25"
+              fill="#AED6F1" stroke="#2980B9" stroke-width="1" />
+        <rect x="130" y="105" width="30" height="25"
+              fill="#AED6F1" stroke="#2980B9" stroke-width="1" />
+      </svg>
+
+    </main>
+
+    <hr />
+
+    <footer>
+      <p>&copy; 2025 HTML Documentation System</p>
+    </footer>
+
+  </body>
+</html>
